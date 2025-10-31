@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ejercicios Javascript</title>
+</head>
+
+<body>
+
+	<h1 id="miTitulo">Hola Mundo</h1>
+
+	<p id="parrafo">Este es un parrafo</p>
+
+	<button id="miBoton">Haz Click</button>
+
+	<h2 id="titulo-saludo">Saludo</h2>
+	<label>nombre</label>
+	<input type="text" id="nombre"><br><br>
+	<button id="saludarBtn">Saludar</button>
+
+	<button onclick="contar()">Clic aquí</button>
+    <p id="contador">Clics: 0</p>
+
+
+
+	<ul id="milista"></ul>
+	<input type="text" id="agregar">
+
+	<button id="agregarBTN">Agregar</button><br></br>
+
+	<img id="imagen" src="imagen-ejemplo.jfif" alt="ejemplo de imagen" width="20%" >
+	<br></br>
+	<button id="cambiarBtn">Cambiar</button>
+	<br></br><br></br>
+
+	<div id="circulo" style="width:100px; height:100px; border-radius:50%; background:gray; margin:20px auto;"></div>
+
+  <button onclick="document.getElementById('circulo').style.background='red'">Rojo</button>
+  <button onclick="document.getElementById('circulo').style.background='yellow'">Amarillo</button>
+  <button onclick="document.getElementById('circulo').style.background='green'">Verde</button>
+  <br></br>
+
+ <form id="formulario">
+		<label>Nombre</label>
+	  	<input type="text" id="nombre1">
+	  	<label>Apellido</label>
+	  	<input type="text" id="apellido">
+	  	<label>Edad</label>
+	 	<input type="number" id="edad">
+	 	<button type="submit">Enviar</button>
+	</form>
+
+
+	<br><br>
+	<form id="calculadora">
+		<label>Numero 1</label>
+	  	<input type="number" id="num1">
+	  	<label>Numero 2</label>
+	  	<input type="number" id="num2">
+
+	  	<div>
+	    <button type="button" id="sumar">Sumar</button>
+	    <button type="button" id="restar">Restar</button>
+	    <button type="button" id="multiplicar">Multiplicar</button>
+	    <button type="button" id="dividir">Dividir</button>
+	  	</div>
+
+	  	<h3 id="resultado"></h3>
+	</form>
+
+
+	<script src="script-taller.js"></script>
+
+
+
+</body>
+</html>
